@@ -29,7 +29,8 @@ Analysis code for a cross-sectional study of a free blood pressure screening hel
 │   ├── 01_cleaning.ipynb         
 │   ├── 02_analysis.ipynb        
 │   └── 03_figures.ipynb          
-├── figures/                      
+├── figures/
+├── Paper/                     
 ├── requirements.txt
 └── README.md
 ```
