@@ -3,12 +3,12 @@
 Analysis code for a cross-sectional study of a free blood pressure screening held in Kutaisi, Georgia, from 1 to 25 August 2023. Of the 412 adults aged 45 or older who were screened, the study estimates:
 
 1. **Prevalence:** the proportion with high blood pressure.
-2. **Awareness:** among those with high blood pressure, the proportion never previously diagnosed.
+2. **Unawareness:** among those with high blood pressure, the proportion never previously diagnosed.
 3. **Associated factors:** associations with age, sex, BMI and smoking (multivariable logistic regression).
 
 **High blood pressure** means SBP ≥140 mmHg or DBP ≥90 mmHg at screening, or current use of blood pressure medication (ESH 2023). A sensitivity analysis uses the ≥130/80 mmHg threshold from the 2017 ACC/AHA guideline.
 
-## Main results (real data)
+## Main results 
 
 | | Estimate (95% CI) |
 |---|---|
@@ -30,7 +30,7 @@ Analysis code for a cross-sectional study of a free blood pressure screening hel
 │   ├── 02_analysis.ipynb        
 │   └── 03_figures.ipynb          
 ├── figures/
-├── Paper/                     
+├── paper/                     
 ├── requirements.txt
 └── README.md
 ```
@@ -40,13 +40,15 @@ The data come from a community blood pressure screening in Kutaisi, Georgia (Aug
 
 ## How to run
 
+## How to run
+
+```
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
 
-The screening data are not included in this repository. They come from a community screening without formal ethics approval and cannot be shared publicly. To run the analysis, place the de-identified file `bp_deidentified_working.csv` in the project root (available from the author on request).
-
-Then run the notebooks in order, `00` → `03`.
+Place the de-identified file `bp_deidentified_working.csv` in the project root (see Data availability), then run the notebooks in order, `00` → `03`.
 
 Notes:
 - `01_cleaning.ipynb` sets one implausible weight (study ID `S163`) to missing.
